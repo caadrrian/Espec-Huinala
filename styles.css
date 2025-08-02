@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #008E60;
+  font-family: 'Noto Sans', Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.version-label {
+  position: absolute;
+  top: 24px;
+  right: 40px;
+  color: #fff;
+  background: rgba(22,26,29,0.15);
+  padding: 6px 18px;
+  border-radius: 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  z-index: 10;
+}
+
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+}
+
+.logo-cfe {
+  width: 320px;
+  max-width: 80vw;
+  margin-bottom: 32px;
+  margin-top: 32px;
+  background: transparent;
+}
+
+.titulo {
+  color: #fff;
+  font-size: 2.2rem;
+  font-weight: 700;
+  text-align: right;
+  width: 100%;
+  max-width: 700px;
+  margin: 0 0 40px 0;
+  letter-spacing: 1px;
+}
+
+.acceder-btn {
+  background: #fff;
+  color: #008E60;
+  border: none;
+  border-radius: 8px;
+  padding: 18px 60px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: background 0.2s, color 0.2s;
+}
+.acceder-btn:hover {
+  background: #e6e6e6;
+  color: #005c41;
+}
+
+footer {
+  width: 100%;
+  text-align: center;
+  padding: 18px 0 12px 0;
+  color: #fff;
+  font-size: 1.1rem;
+  background: transparent;
+  letter-spacing: 1px;
+  font-weight: 400;
+}
